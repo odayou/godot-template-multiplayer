@@ -1,0 +1,24 @@
+﻿config_version=5
+
+[application]
+config/name="Multiplayer Template"
+config/description="Multiplayer starter template"
+run/main_scene="res://scenes/main.tscn"
+config/icon="res://icon.svg"
+
+[autoload]
+
+NetworkManager="*res://scripts/autoload/NetworkManager.gd"
+GameManager="*res://scripts/autoload/GameManager.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+ScreenManager="*res://scripts/autoload/ScreenManager.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method = "forward_plus"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/harbor-bootstrap/plugin.cfg", "res://addons/phantom_camera/plugin.cfg")
